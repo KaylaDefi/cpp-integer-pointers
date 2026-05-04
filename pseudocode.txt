@@ -1,0 +1,26 @@
+Start
+
+Declare integer variables val1, val2, val3
+Declare integer pointers ptr1, ptr2, ptr3
+
+Display "Enter three integer values"
+Prompt for Value 1 and store input in val1
+Prompt for Value 2 and store input in val2
+Prompt for Value 3 and store input in val3
+
+Allocate dynamic memory for ptr1 using new and store val1 in that memory
+Allocate dynamic memory for ptr2 using new and store val2 in that memory
+Allocate dynamic memory for ptr3 using new and store val3 in that memory
+
+Display the values stored in val1, val2, and val3
+Display the memory address and dereferenced value for ptr1
+Display the memory address and dereferenced value for ptr2
+Display the memory address and dereferenced value for ptr3
+
+Delete the dynamic memory for ptr1
+Delete the dynamic memory for ptr2
+Delete the dynamic memory for ptr3
+
+Set ptr1, ptr2, and ptr3 to null
+
+End
