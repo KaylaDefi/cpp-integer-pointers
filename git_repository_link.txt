@@ -1,6 +1,3 @@
 Git Repository Link:
 
-Paste your repository URL here once your Git remote is created.
-
-Example:
-https://github.com/your-username/cpp-integer-pointers
+git@github.com:KaylaDefi/cpp-integer-pointers.git
